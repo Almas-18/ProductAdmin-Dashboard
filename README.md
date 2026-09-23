@@ -1,3 +1,29 @@
+# Product Admin Dashboard
+
+A responsive product management dashboard built with Next.js, React, Axios, and DummyJSON.
+
+## Project Overview
+
+This project is a responsive product admin dashboard that allows authenticated users to manage products.
+
+### Main Features
+
+- User login and logout
+- Protected product pages
+- Product listing
+- Search with debounce
+- Category filtering
+- Price, rating, and title sorting
+- Stock filtering
+- Pagination with page size selection
+- Responsive desktop and mobile UI
+- Product details
+- Add product
+- Edit product
+- Delete product
+- Loading, error, empty, and retry states
+- URL-based search, filters, sorting, and pagination
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
