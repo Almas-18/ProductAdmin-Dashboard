@@ -60,3 +60,26 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Completed Features
+
+- [x] Login with DummyJSON authentication
+- [x] Protected routes
+- [x] Logout
+- [x] Product listing
+- [x] Search with debounce
+- [x] Search race-condition handling
+- [x] Category filtering
+- [x] Stock filtering
+- [x] Sorting by price, rating, and title
+- [x] Pagination with 10, 20, and 50 items
+- [x] Product details page
+- [x] Add product
+- [x] Edit product
+- [x] Delete product with confirmation
+- [x] Form validation
+- [x] Loading, error, empty, and retry states
+- [x] Responsive desktop and mobile design
+- [x] URL-based search, filters, sorting, and pagination
+- [x] Axios API setup with interceptors
+- [x] Duplicate-click protection for login and mutations
