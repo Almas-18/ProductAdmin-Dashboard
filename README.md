@@ -1,85 +1,164 @@
-# Product Admin Dashboard
+# 🛍️ Product Admin Dashboard
 
-A responsive product management dashboard built with Next.js, React, Axios, and DummyJSON.
+<p align="center">
+  <a href="https://productadmin-dashboard.netlify.app/login">
+    <img src="https://img.shields.io/badge/Live%20Demo-View%20Dashboard-blue?style=for-the-badge" alt="Live Demo"/>
+  </a>
+</p>
 
-## Project Overview
+A responsive **Product Admin Dashboard** built using Next.js, React, Axios, and DummyJSON API. This application provides an interface for managing products with authentication, search, filtering, sorting, pagination, and CRUD operations.
 
-This project is a responsive product admin dashboard that allows authenticated users to manage products.
+🌐 **Live Demo:** [Product Admin Dashboard](https://productadmin-dashboard.netlify.app/login)
 
-### Main Features
+## 📌 Project Overview
 
-- User login and logout
-- Protected product pages
-- Product listing
-- Search with debounce
-- Category filtering
-- Price, rating, and title sorting
-- Stock filtering
-- Pagination with page size selection
-- Responsive desktop and mobile UI
-- Product details
-- Add product
-- Edit product
-- Delete product
-- Loading, error, empty, and retry states
-- URL-based search, filters, sorting, and pagination
+The Product Admin Dashboard is designed to simplify product management through a responsive and user-friendly interface.
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Authenticated users can view, search, filter, sort, add, edit, and delete products.
 
-## Getting Started
+## 🚀 Key Features
 
-First, run the development server:
+- **Authentication:** User login and logout.
+- **Protected Routes:** Restricts access to product pages.
+- **Product Management:** View and manage product information.
+- **Search:** Debounced product search.
+- **Category Filtering:** Filter products by category.
+- **Sorting:** Sort by price, rating, and title.
+- **Stock Filtering:** Filter products based on availability.
+- **Pagination:** Select 10, 20, or 50 products per page.
+- **Product Details:** View individual product information.
+- **CRUD Operations:** Add, edit, and delete products.
+- **Form Validation:** Validate product input.
+- **Error Handling:** Loading, error, empty, and retry states.
+- **Responsive Design:** Desktop and mobile-friendly interface.
+- **URL State Management:** Search, filters, sorting, and pagination reflected in the URL.
+- **Axios Interceptors:** Centralized API request and response handling.
+- **Duplicate-Click Protection:** Prevents repeated login and mutation submissions.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React framework |
+| React.js | UI development |
+| JavaScript | Application logic |
+| Axios | API integration |
+| DummyJSON | Product and authentication API |
+| CSS | Responsive styling |
+| Git & GitHub | Version control |
+
+## 🖥️ Project Preview
+
+**Live Application:** [Open Product Admin Dashboard](https://productadmin-dashboard.netlify.app/login)
+
+Add your screenshots below:
+
+### Login Page
+
+![Login Page](screenshots/login.png)
+
+### Product Dashboard
+
+![Product Dashboard](screenshots/dashboard.png)
+
+### Product Management
+
+![Product Management](screenshots/products.png)
+
+## 📂 Project Structure
+
+```text
+Product-Admin-Dashboard/
+│
+├── app/
+│   ├── login/
+│   ├── products/
+│   ├── layout.js
+│   └── page.js
+│
+├── components/
+│
+├── public/
+│
+├── services/
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+*Note: The structure above is a simplified overview. Actual folders may differ.*
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Product-Admin-Dashboard
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 5. Open in browser
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Visit:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+http://localhost:3000
+```
 
-## Learn More
+## 🔗 API Integration
 
-To learn more about Next.js, take a look at the following resources:
+This project uses the [DummyJSON API](https://dummyjson.com/) for:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- User authentication
+- Product listing
+- Product search
+- Category filtering
+- Product details
+- Product creation, updating, and deletion
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📚 Concepts Practiced
 
-## Deploy on Vercel
+- Next.js application development
+- React components and state management
+- API integration using Axios
+- Authentication and protected routes
+- Debouncing and race-condition handling
+- CRUD operations
+- URL search parameters
+- Pagination and filtering
+- Form validation
+- Responsive UI development
+- Error and loading state management
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 👩‍💻 Developer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Almas Bagwan**
 
-## Completed Features
+Aspiring Software Developer | Frontend Developer | Data Analytics Learner
 
-- [x] Login with DummyJSON authentication
-- [x] Protected routes
-- [x] Logout
-- [x] Product listing
-- [x] Search with debounce
-- [x] Search race-condition handling
-- [x] Category filtering
-- [x] Stock filtering
-- [x] Sorting by price, rating, and title
-- [x] Pagination with 10, 20, and 50 items
-- [x] Product details page
-- [x] Add product
-- [x] Edit product
-- [x] Delete product with confirmation
-- [x] Form validation
-- [x] Loading, error, empty, and retry states
-- [x] Responsive desktop and mobile design
-- [x] URL-based search, filters, sorting, and pagination
-- [x] Axios API setup with interceptors
-- [x] Duplicate-click protection for login and mutations
+- GitHub: [Almas-18](https://github.com/Almas-18)
+- Live Project: [Product Admin Dashboard](https://productadmin-dashboard.netlify.app/login)
+
+---
+
+<p align="center">
+  Made with ❤️ by Almas Bagwan
+</p>
